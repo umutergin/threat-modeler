@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Claude Code internals
+.claude/
+
+# OS
+.DS_Store
